@@ -2,6 +2,17 @@
 
 [![lean.yml](https://github.com/BenFrohman/DHL-3-2-implies-liminf-prime-gap-le-6/actions/workflows/lean.yml/badge.svg?branch=master)](https://github.com/BenFrohman/DHL-3-2-implies-liminf-prime-gap-le-6/actions/workflows/lean.yml)
 
+## Current official CI kernel certificate
+
+[certificates/kernel-certificate-run47090170598-757753cc/](certificates/kernel-certificate-run47090170598-757753cc/) holds the unmodified CI artifact from [run 47090170598](https://github.com/BenFrohman/DHL-3-2-implies-liminf-prime-gap-le-6/actions/runs/47090170598) on commit `757753cc` (master), whose Lean sources match this branch. Quoted from its files:
+- `lean-toolchain: leanprover/lean4:v4.30.0-rc1`
+- `Build completed successfully (8267 jobs).`
+- `RESULT: 0 hits`
+- `AUDIT PASS: 29 theorems in 2 modules depend only on propext, Classical.choice, Quot.sound (or on no axioms)`
+- `RESULT: 3 of 3 modules replayed through the kernel, 0 failures`
+
+The earlier certificate files in `certificates/` (run 43953546179) are kept unchanged as history.
+
 ## Kernel certificate
 
 [certificates/CERTIFICATE.md](certificates/CERTIFICATE.md): commit `0546ab9`, `leanprover/lean4:v4.30.0-rc1`. `lake build` passes; the sorry/axiom scan finds 0 hits; **29 theorems depend only on `propext`, `Classical.choice`, `Quot.sound`**; 3 of 3 modules replayed through the kernel, 0 failures ([CI run](https://github.com/BenFrohman/DHL-3-2-implies-liminf-prime-gap-le-6/actions/runs/43937997202)).
