@@ -1,5 +1,7 @@
 # dhl32-lean — DHL[3,2] ⇒ H₁ ≤ 6, formalized in Lean 4 + Mathlib
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.23931800.svg)](https://doi.org/10.5281/zenodo.23931800)
+
 [![lean.yml](https://github.com/BenFrohman/DHL-3-2-implies-liminf-prime-gap-le-6/actions/workflows/lean.yml/badge.svg?branch=master)](https://github.com/BenFrohman/DHL-3-2-implies-liminf-prime-gap-le-6/actions/workflows/lean.yml)
 
 ## Current official CI kernel certificate
